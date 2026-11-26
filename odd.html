@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    enter the no=<input type="text" id="t1"><br><br>
+    result=<input type="text" id="t2"><br><br>
+    <input type="button" value="check" onclick="odd()">
+    <p id="p1"></p>
+    <script>
+        function odd()
+        {
+        let x=Number(document.getElementById('t1').value)
+        if (x%2==0)
+        {
+            document.getElementById('t2').value="even no="+x
+            document.getElementById('p1').innerHTML="even no="+x
+            alert("even no")
+        }
+        else{
+            document.getElementById('t2').value="odd no="+x
+            document.getElementById('p1').innerHTML="odd no="+x
+            alert("odd no")
+        }
+        }
+    </script>
+</body>
+</html>
